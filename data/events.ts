@@ -1114,6 +1114,109 @@ export const events: Event[] = [
     "cost": "Free",
     "carlsNote": "A Saturday afternoon is a lot easier to protect than a weeknight."
   },
+  {
+    "id": "pm-supper-club-seattle-dec-2026",
+    "title": "PM Supper Club: Seattle Edition",
+    "date": "2026-12-04",
+    "time": "5:30 PM",
+    "location": "Noi Thai Cuisine, 1303 1st Ave",
+    "neighborhood": "Downtown",
+    "description": "A small-group dinner just for product managers to meet each other and talk shop over a meal, organized by Tanvi Kadari (a PM at Microsoft). Spots are kept small so everyone at the table can be part of the conversation.",
+    "url": "https://luma.com/3141ew4r",
+    "type": "networking",
+    "cost": "Free to register (approval required), pay for your own dinner"
+  },
+  {
+    "id": "new-tech-seattle-dec-2026",
+    "title": "New Tech Seattle: December",
+    "date": "2026-12-08",
+    "time": "5:30 - 7:45 PM",
+    "location": "The Collective, 400 Dexter Ave N",
+    "neighborhood": "South Lake Union",
+    "description": "Seattle's biggest monthly tech meetup with hosted bites, drinks, and three 8-minute demos plus Q&A: what breaks when LLM agents hit production (Rainy Jain, Amazon), a companion app for martial artists (Felix Izarra), and AI-era go-to-market (Prince Bajracharya).",
+    "url": "https://luma.com/qatuzu0k",
+    "type": "networking",
+    "cost": "$20 early bird / $27 last minute",
+    "carlsNote": "Grab a ticket on Luma ahead of time."
+  },
+  {
+    "id": "lennys-seattle-dec-2026",
+    "title": "Lenny's Newsletter Meetup in Seattle",
+    "date": "2026-12-09",
+    "time": "6:00 - 8:00 PM",
+    "location": "Stoup Brewing - Capitol Hill, 1158 Broadway",
+    "neighborhood": "Capitol Hill",
+    "description": "A relaxed evening to hang out and talk product and growth with other folks in Seattle. Everyone is welcome whether or not you subscribe to the newsletter. Drinks courtesy of PostHog.",
+    "url": "https://luma.com/an173zfu",
+    "type": "networking",
+    "cost": "Free",
+    "featured": true,
+    "carlsNote": "I'm hosting our December Lenny's community meetup at Stoup. Come say hi!"
+  },
+  {
+    "id": "seattle-pm-social-dec-2026",
+    "title": "Seattle Product Managers Social",
+    "date": "2026-12-10",
+    "time": "5:00 PM onward",
+    "location": "TeKu Tavern + Cafe, 552 Denny Way",
+    "neighborhood": "South Lake Union",
+    "description": "A casual happy hour for Seattle's PM community, organized by Tanvi Kadari. Product managers of all levels are welcome, from APMs and startup PMs to folks between roles.",
+    "url": "https://luma.com/mn4i37fw",
+    "type": "social",
+    "cost": "Free (approval required), pay your own tab",
+    "carlsNote": "Drop in whenever you can after 5."
+  },
+  {
+    "id": "codex-community-meetup-dec-2026",
+    "title": "Codex Community Meetup: Build Stuff Which Matters",
+    "date": "2026-12-10",
+    "time": "6:00 - 8:00 PM",
+    "location": "Pike/Pine (exact address shared after registering)",
+    "neighborhood": "Capitol Hill",
+    "description": "Codex Ambassador Aman Goyal and Yujian Tang host an evening of live demos of useful products built with OpenAI's Codex. After a rundown of recent OpenAI and Codex updates, three local builders each get six minutes to demo and take questions, then light refreshments and mingling.",
+    "url": "https://luma.com/moifqrhg",
+    "type": "talk",
+    "cost": "Free"
+  },
+  {
+    "id": "claude-tavily-build-day-dec-2026",
+    "title": "Claude Community x Tavily Build Day",
+    "date": "2026-12-12",
+    "time": "9:00 AM - 3:00 PM",
+    "location": "Westlake (exact address shared on approval)",
+    "neighborhood": "Westlake",
+    "description": "The Seattle stop of a 10-city Saturday hackathon hosted by Shrey Shah. Everyone gets a surprise prompt at 9 AM, builds solo or in teams of up to four with Claude Code and Tavily's web search API, and demos for local judges in the afternoon. API credits, pizza, and drinks provided.",
+    "url": "https://luma.com/claude-74no",
+    "type": "workshop",
+    "cost": "Free (approval required)",
+    "carlsNote": "Bring your laptop and charger."
+  },
+  {
+    "id": "ai-agents-seattle-dec-2026",
+    "title": "AI Agents Seattle: December",
+    "date": "2026-12-15",
+    "time": "5:00 - 8:00 PM",
+    "location": "Foundations, 1605 Boylston Ave",
+    "neighborhood": "Capitol Hill",
+    "description": "Baruch Sadogursky from Port on \"Like It or Not, You're the CTO Now\": managing AI coding agents once you have a bunch of them writing and reviewing code, including giving them the right context and catching bad decisions before they ship.",
+    "url": "https://luma.com/7lmkqvyh",
+    "type": "talk",
+    "cost": "Free (approval required)",
+    "carlsNote": "Super relevant if you're building with coding agents yourself."
+  },
+  {
+    "id": "builder-night-issaquah-dec-2026",
+    "title": "Builder Night: AI & Vibe Coding Show-and-Tell",
+    "date": "2026-12-21",
+    "time": "6:00 - 8:00 PM",
+    "location": "Formula Brewing, 1875 NW Poplar Way",
+    "neighborhood": "Issaquah",
+    "description": "Chris Pirillo hosts a casual Eastside show-and-tell for technical and non-technical folks building projects with AI, over pizza and beer. Free parking right outside.",
+    "url": "https://luma.com/t2ugjt2x",
+    "type": "social",
+    "cost": "Free ($10 optional donation)",
+    "carlsNote": "The main event on the calendar if you're still in town the week of Christmas."
+  }
 ];
 
 // Helper functions for filtering/sorting

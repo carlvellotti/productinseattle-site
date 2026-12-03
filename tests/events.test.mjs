@@ -22,10 +22,20 @@ test("October replaces September in upcoming listings", () => {
 
 test("November replaces October in upcoming listings", () => {
   const upcoming = getUpcomingEvents(undefined, new Date("2026-11-05T20:00:00Z"));
-  assert.equal(upcoming.length, 9);
-  assert.ok(upcoming.every(event => event.date.startsWith("2026-11")));
+  const november = upcoming.filter(event => event.date.startsWith("2026-11"));
+  assert.equal(november.length, 9);
+  assert.ok(upcoming.every(event => event.date >= "2026-11-05"));
+  assert.ok(!upcoming.some(event => event.date.startsWith("2026-10")));
+  assert.equal(november.filter(event => event.featured).length, 1);
+  assert.equal(new Set(november.map(event => event.url)).size, 9);
+});
+
+test("December replaces November in upcoming listings", () => {
+  const upcoming = getUpcomingEvents(undefined, new Date("2026-12-03T20:00:00Z"));
+  assert.equal(upcoming.length, 8);
+  assert.ok(upcoming.every(event => event.date.startsWith("2026-12")));
   assert.equal(upcoming.filter(event => event.featured).length, 1);
-  assert.equal(new Set(upcoming.map(event => event.url)).size, 9);
+  assert.equal(new Set(upcoming.map(event => event.url)).size, 8);
 });
 
 test("event ids are unique", () => {
@@ -45,5 +55,5 @@ test("winter dates use Pacific standard time", () => {
 });
 
 test("after the roundup expires there are no stale upcoming events", () => {
-  assert.deepEqual(getUpcomingEvents(undefined, new Date("2026-11-22T12:00:00Z")), []);
+  assert.deepEqual(getUpcomingEvents(undefined, new Date("2026-12-22T12:00:00Z")), []);
 });
